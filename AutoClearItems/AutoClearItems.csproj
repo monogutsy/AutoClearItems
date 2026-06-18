@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>AutoClearItems</RootNamespace>
+    <AssemblyName>AutoClearItems</AssemblyName>
+    <Version>1.0.0</Version>
+    <Authors>MonoGutsy</Authors>
+    <Description>A TShock plugin that automatically clears old dropped items from the world.</Description>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="TShock" Version="6.1.0" />
+  </ItemGroup>
+
+</Project>
